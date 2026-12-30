@@ -5,8 +5,8 @@ import 'package:flutter/foundation.dart';
 const String _configuredApiRoot = String.fromEnvironment('API_BASE_URL');
 
 String get _defaultApiRoot {
-  // Default to local development server
-  return 'http://10.0.2.2:4000';
+  // Default to production server
+  return 'https://academic-erp-api-u026.onrender.com';
 }
 
 final String apiBaseUrlNoPrefix =
